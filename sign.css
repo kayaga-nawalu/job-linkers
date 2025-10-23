@@ -1,0 +1,45 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+  }
+  
+  /* Hero Section */
+  .signin-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://i.imgur.com/xYCHb5O.jpg') center/cover no-repeat;
+    height: 70vh;
+  }
+  
+  /* Modal styling */
+  .modal-content {
+    border-radius: 20px;
+  }
+  
+  .form-control:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+  }
+  
+  .btn-warning {
+    background-color: #ffb703;
+    border: none;
+    transition: 0.3s;
+  }
+  
+  .btn-warning:hover {
+    background-color: #ff8c00;
+    transform: translateY(-2px);
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #212529;
+    color: white;
+  }
+  
+  /* Navbar hover */
+  .nav-link:hover {
+    color: #ffc107 !important;
+    transition: 0.3s ease;
+  }
+  

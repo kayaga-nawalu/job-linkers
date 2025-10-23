@@ -1,0 +1,48 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #302c2c;
+  }
+  
+  /* Header Section */
+  .employers-header {
+
+        background-color: #007bff;  
+        color: #ffffff;             
+        text-shadow: none;          
+      
+      
+
+                      
+  }
+  
+  /* Employer Cards */
+  .employer-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .employer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+  }
+  .employer-card img {
+    height: 180px;
+    object-fit: cover;
+  }
+  .employer-card .card-body {
+    background-color: #fff;
+  }
+  
+  /* Buttons */
+  .btn-primary {
+    border-radius: 25px;
+    font-weight: 500;
+  }
+  
+  /* Footer */
+  footer {
+    background: #111;
+    color: #fff;
+  }
+  

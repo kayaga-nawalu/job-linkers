@@ -1,0 +1,51 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+  }
+  
+  /* Hero Section */
+  .contact-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://i.imgur.com/EQmMF5W.jpg') center/cover no-repeat;
+    height: 65vh;
+  }
+  
+  /* Contact form styling */
+  .card {
+    background-color: #ffffff;
+    border-radius: 15px;
+  }
+  
+  .form-control:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+  }
+  
+  /* Buttons */
+  .btn-warning {
+    background-color: #ffb703;
+    border: none;
+    transition: 0.3s ease;
+  }
+  
+  .btn-warning:hover {
+    background-color: #ff8c00;
+    transform: translateY(-2px);
+  }
+  
+  /* Map */
+  .map-section iframe {
+    filter: brightness(95%);
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #212529;
+  }
+  
+  /* Navbar hover */
+  .nav-link:hover {
+    color: #ffc107 !important;
+    transition: 0.3s ease;
+  }
+  

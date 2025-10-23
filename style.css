@@ -1,0 +1,203 @@
+:root {
+    --accent: #e15b3a;
+    --muted: #6c6f76;
+    --card-bg: #ffffff;
+    --hero-bg: #262a30;
+    --overlay: rgba(24,28,34,0.55);
+  }
+  
+  /* General */
+  body {
+    font-family: "Work Sans", sans-serif;
+    background: #f4f5f7;
+    color: #222;
+  }
+  
+  /* Navbar */
+  .navbar {
+    background: rgba(20,24,30,0.95);
+    padding: .75rem 1rem;
+  }
+  .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #fff;
+  }
+  .nav-link {
+    color: #e6e8eb !important;
+    font-weight: 500;
+  }
+  .nav-link:hover {
+    color: #fff !important;
+  }
+  
+  /* Hero Section */
+  .hero {
+    position: relative;
+    min-height: 420px;
+    background: linear-gradient(180deg, rgba(8,10,15,0.55), rgba(8,10,15,0.55)), url('banner-placeholder.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    padding: 3.5rem 1rem;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--overlay);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+  }
+  .hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 3rem;
+    line-height: 1.1;
+  }
+  .hero p.lead {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.88);
+    max-width: 640px;
+  }
+  .hero .btn-primary {
+    background: var(--accent);
+    border: none;
+    box-shadow: 0 6px 18px rgba(225,91,58,0.18);
+  }
+  .hero .btn-outline-light {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(255,255,255,0.12);
+    color: #fff;
+    margin-left: .6rem;
+  }
+  .hero-img {
+    max-width: 380px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  }
+  
+  /* Cards */
+  .card-column {
+    margin-top: -48px;
+    padding-bottom: 2.5rem;
+  }
+  .job-card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(20,24,30,0.06);
+    transition: transform .18s ease;
+  }
+  .job-card:hover {
+    transform: translateY(-6px);
+  }
+  .card-topbar {
+    background: #1f2328;
+    color: #fff;
+    padding: .6rem .9rem;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+  }
+  .plus {
+    background: rgba(255,255,255,0.06);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: .85rem;
+  }
+  .card-img-top {
+    height: 130px;
+    object-fit: cover;
+    width: 100%;
+  }
+  .card-title {
+    font-weight: 700;
+    margin-bottom: .35rem;
+  }
+  .list-unstyled li {
+    color: var(--muted);
+    font-size: .92rem;
+  }
+  
+  /* Directions */
+  .directions {
+    background: linear-gradient(90deg,#fff,#f8f9fb);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(20,24,30,0.04);
+  }
+  .directions h4 {
+    font-weight: 700;
+  }
+  .directions p {
+    color: #45474a;
+    margin-bottom: 0;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 1.6rem;
+    text-align: center;
+    color: #6b6f75;
+  }
+  
+  /* Responsive */
+  @media (max-width: 767px) {
+    .hero h1 { font-size: 2rem; }
+    .card-column { margin-top: -26px; }
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Hero Section */
+  .hero {
+    height: 80vh;
+    background: linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.7)),
+                url('../images/hero.jpg') center/cover no-repeat;
+  }
+  
+  /* Navbar */
+  .navbar-brand {
+    font-size: 1.5rem;
+    color: #fff !important;
+  }
+  
+  /* Cards */
+  .card {
+    border: none;
+    transition: transform 0.3s ease;
+  }
+  .card:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Footer */
+  footer {
+    background: #111;
+    color: #fff;
+  }
+  /* Sign In Button hover */
+.btn-warning {
+  background-color: #ffb703;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #ff8c00;
+  transform: translateY(-2px);
+}
+
+/* Modal styling */
+.modal-content {
+  border-radius: 20px;
+}
+
+.form-control:focus {
+  border-color: #ffc107;
+  box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
